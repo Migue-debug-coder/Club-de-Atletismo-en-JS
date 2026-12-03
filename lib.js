@@ -116,7 +116,6 @@ function mostrar_info(array,atletas){
     pie_tabla.appendChild(td);
 }
 
-
 // Apartado I: Mejorar las marcas personales
 function mejorar_marca(atletas){
     let porcentaje_mejora = window.prompt("Introduzca el procentaje de mejora de las marcas: ");
